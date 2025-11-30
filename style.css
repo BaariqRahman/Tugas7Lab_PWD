@@ -1,0 +1,30 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  background: whitesmoke;
+  padding: 20;
+}
+
+h2 {
+  text-align: center;
+  color: blueviolet;
+}
+
+table {
+  width: 75%;
+  margin: auto;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 0 10px brown;
+}
+
+tr,
+td {
+  text-align: center;
+  padding: 12px;
+  border: 1 px solid blueviolet;
+}
+
+th {
+  background: gray;
+  color: white;
+}
